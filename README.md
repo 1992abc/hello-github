@@ -4,10 +4,17 @@
 
 ## 下载（Release v1.0）
 
+> 因 GitHub 附件名不支持中文，压缩包使用英文文件名；下载后可自行重命名。
+
 | 版本 | 附件 | 适用环境 | 说明 |
 |---|---|---|---|
-| 免安装 exe 版 | `桌面圣诞老人免安装版.zip` | Windows 64 位 | 解压后双击 `SantaApp.exe`，无需安装 Python 或依赖，摄像头手势互动、离线语音与音乐 |
-| 网页版 | `桌面圣诞老人网页版.zip` | Windows / macOS / Linux | 解压后双击 `run.bat`，浏览器打开；需本机 Python 3 起本地服务，手势识别在浏览器内完成 |
+| 免安装 exe 版 | `santa-exe.zip`（解压后双击 `SantaApp.exe`） | Windows 64 位 | 无需安装 Python 或依赖，摄像头手势互动、离线语音与音乐 |
+| 网页版 | `santa-web.zip`（解压后双击 `run.bat`） | Windows / macOS / Linux | 需本机 Python 3 起本地服务，浏览器打开，手势识别在浏览器内完成 |
+
+直接下载地址：
+
+- 免安装版：`https://github.com/1992abc/hello-github/releases/download/v1.0/santa-exe.zip`
+- 网页版：`https://github.com/1992abc/hello-github/releases/download/v1.0/santa-web.zip`
 
 ## 手势一览
 
